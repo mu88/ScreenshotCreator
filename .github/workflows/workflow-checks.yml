@@ -12,4 +12,4 @@ jobs:
       packages: read
       actions: read
       contents: read
-    uses: mu88/common/.github/workflows/gha-checks.yml@85b768591d2fbea9dac7b32e29cd6bcf4e9de5a3 # main
+    uses: mu88/common/.github/workflows/gha-checks.yml@64331fcb11e9aa73b704ed8b0298272ce90658d2 # main
