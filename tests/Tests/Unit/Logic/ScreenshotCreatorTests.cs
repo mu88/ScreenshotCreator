@@ -106,8 +106,8 @@ public class ScreenshotCreatorTests
         await pageMock.Received(1)
             .ScreenshotAsync(Arg.Is<PageScreenshotOptions>(options => options.Path == screenshotOptions.ScreenshotFile &&
                 options.Type == ScreenshotType.Png));
-        await pageMock.Received(2).GetByText("You are not allowed to view this page because of visibility restrictions.")
-            .WaitForAsync(Arg.Any<LocatorWaitForOptions?>());
+        await pageMock.GetByText("You are not allowed to view this page because of visibility restrictions.").Received(1)
+            .WaitForAsync(Arg.Is<LocatorWaitForOptions>(options => options.Timeout == 30_000 && options.State == WaitForSelectorState.Visible));
         playwrightHelperMock.Received(1).CreatePlaywrightFacade();
         await playwrightHelperMock.Received(4).WaitAsync(CancellationToken.None);
         await playwrightFacadeMock.Received(1).GetPlaywrightPageAsync();
@@ -229,6 +229,8 @@ public class ScreenshotCreatorTests
         await testee.CreateScreenshotAsync(800, 480, CancellationToken.None);
 
         // Assert
+        await pageMock.GetByText(screenshotOptions.AvailabilityIndicator).Received(1)
+            .WaitForAsync(Arg.Is<LocatorWaitForOptions>(options => options.Timeout == 30_000 && options.State == WaitForSelectorState.Visible));
         await pageMock.Received(1)
             .ScreenshotAsync(Arg.Is<PageScreenshotOptions>(options => options.Path == screenshotOptions.ScreenshotFile &&
                 options.Type == ScreenshotType.Png));
