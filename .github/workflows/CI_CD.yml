@@ -31,7 +31,7 @@ jobs:
 
     needs: ci_cd
 
-    uses: mu88/common/.github/workflows/ci-cd.yml@64331fcb11e9aa73b704ed8b0298272ce90658d2 # main
+    uses: mu88/common/.github/workflows/ci-cd.yml@f49537b10848d62110828abddc65a621d38ed109 # main
     with:
       docker-attest-provenance-and-sbom: true
       docker-publish-project: src/ScreenshotCreator.Api/ScreenshotCreator.Api.csproj
