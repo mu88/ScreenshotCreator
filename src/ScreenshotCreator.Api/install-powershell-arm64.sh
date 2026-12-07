@@ -6,7 +6,7 @@ set -euo pipefail
 readonly POWERSHELL_SHA256="13d317610ba133c002990c40622a886989368460451809861f378c25730989f4"
 
 apt-get update
-apt-get install -y wget libssl3 libunwind8
+apt-get install -y wget libssl3 libunwind8 libatomic1
 mkdir -p /opt/microsoft/powershell/7
 wget -O /tmp/powershell.tar.gz https://github.com/PowerShell/PowerShell/releases/download/v7.4.0/powershell-7.4.0-linux-arm64.tar.gz
 # Verifying the checksum defends against a tampered or redirected download (docker/shell:S6506),
