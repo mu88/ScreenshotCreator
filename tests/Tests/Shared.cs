@@ -12,8 +12,8 @@ public static class Shared
             .WithNetwork(network)
             .WithNetworkAliases(containerName)
             .WithPortBinding(8080, true)
-            .WithResourceMapping(new DirectoryInfo(Path.Combine(Environment.CurrentDirectory, "testData", "openhab", "conf")), "/openhab/conf")
-            .WithResourceMapping(new DirectoryInfo(Path.Combine(Environment.CurrentDirectory, "testData", "openhab", "userdata")), "/openhab/userdata")
+            .WithResourceMapping(DirectoryPath.Of(Path.Combine(Environment.CurrentDirectory, "testData", "openhab", "conf")), DirectoryPath.Of("/openhab/conf"))
+            .WithResourceMapping(DirectoryPath.Of(Path.Combine(Environment.CurrentDirectory, "testData", "openhab", "userdata")), DirectoryPath.Of("/openhab/userdata"))
             .WithWaitStrategy(Wait.ForUnixContainer()
                 .UntilExternalTcpPortIsAvailable(8080)
                 .UntilHttpRequestIsSucceeded(strategy => strategy
