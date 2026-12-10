@@ -2,6 +2,27 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="6.0.1"></a>
+## [6.0.1](https://www.github.com/mu88/ScreenshotCreator/releases/tag/6.0.1) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* update .NET runtime and SDK for security ([7332665](https://www.github.com/mu88/ScreenshotCreator/commit/73326651c6d2836ca79476452a1865b430cc55a2))
+* **api:** make image response local function static ([c7b5ed1](https://www.github.com/mu88/ScreenshotCreator/commit/c7b5ed1c72448824e90152851fd8bfff5713697a))
+
+### ✅ Tests
+
+* verify screenshot wait options ([bf79880](https://www.github.com/mu88/ScreenshotCreator/commit/bf79880b8681880b6b51d0b0f6e67b3ba66cab6b))
+
+### 🔧 Chores
+
+* **deps:** update all dependencies ([f461ee1](https://www.github.com/mu88/ScreenshotCreator/commit/f461ee16107eda925fd43fedacd59ac4cb0af147))
+* **deps:** update all dependencies ([d680163](https://www.github.com/mu88/ScreenshotCreator/commit/d680163cff5da05de864308665b3dbf3718c3d9b))
+* **deps:** update all dependencies ([9ca0129](https://www.github.com/mu88/ScreenshotCreator/commit/9ca0129733b234d2fdd6257979fcc1c6940c9c78))
+* **deps:** update dependency dotnet-sonarscanner to v12.1.0 ([31257c0](https://www.github.com/mu88/ScreenshotCreator/commit/31257c050e245e1ac913afd5292567c8e34c2bd7))
+* **deps:** update dependency microsoft.playwright to 1.65.1 ([056fc7f](https://www.github.com/mu88/ScreenshotCreator/commit/056fc7f91c67f17a3548ebbf6ca8fd0d4e18dd7a))
+* **deps:** update Stryker to 5.2.0 ([4e42669](https://www.github.com/mu88/ScreenshotCreator/commit/4e42669883c9f5d31e42fd34abea56738bea1ced))
+
 <a name="6.0.0"></a>
 ## [6.0.0](https://www.github.com/mu88/ScreenshotCreator/releases/tag/6.0.0) (2026-11-27)
 
