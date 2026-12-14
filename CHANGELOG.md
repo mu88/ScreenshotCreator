@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="6.0.2"></a>
+## [6.0.2](https://www.github.com/mu88/ScreenshotCreator/releases/tag/6.0.2) (2026-12-14)
+
+### 🔧 Chores
+
+* **deps:** update all dependencies ([25d2b71](https://www.github.com/mu88/ScreenshotCreator/commit/25d2b711eab4a0833d30c16bd0f0cf6b40ca03d0))
+
 <a name="6.0.1"></a>
 ## [6.0.1](https://www.github.com/mu88/ScreenshotCreator/releases/tag/6.0.1) (2026-12-10)
 
