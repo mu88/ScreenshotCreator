@@ -32,9 +32,9 @@
       },
       "Scalar.AspNetCore": {
         "type": "Direct",
-        "requested": "[3.4.3, )",
-        "resolved": "3.4.3",
-        "contentHash": "W5RMEh/lRMaxhR3TYccxcH0yLNnKwQGF9q8ijB2DDVH/iv5vfjPSo777RUyhnHgCks6SE/li/iXX5ubezlqJ9Q=="
+        "requested": "[3.5.0, )",
+        "resolved": "3.5.0",
+        "contentHash": "TXn70YMPW6eQ4W6Nai2BI9Al8RVkiP5BFg1+OF80HUyTNG03dn+cQnrvNCKvbmBhu7mLDtie0U2aktiCLLwjXw=="
       },
       "IDisposableAnalyzers": {
         "type": "Transitive",
@@ -43,8 +43,8 @@
       },
       "Magick.NET.Core": {
         "type": "Transitive",
-        "resolved": "15.1.1",
-        "contentHash": "Jb8ph4BtzabDb9PRjXy1bWJVVZIelcOA1WicWzYgHhHeyzaKXbRgYdEq3DBQmFQgT/tw65oiyVTDee+SN1hX4Q=="
+        "resolved": "15.1.2",
+        "contentHash": "M22/jgdjaHrV4Msda2fv3VHs1WPT1zfSzYtBSd2QBBJR37ovaK+pOEb0WDD3ouKfnaKR7ZyxsTbgbAJ07ARzBA=="
       },
       "Meziantou.Analyzer": {
         "type": "Transitive",
@@ -167,26 +167,26 @@
       "screenshotcreator.logic": {
         "type": "Project",
         "dependencies": {
-          "Magick.NET-Q16-AnyCPU": "[15.1.1, )",
-          "Microsoft.Bcl.TimeProvider": "[11.0.0, )",
+          "Magick.NET-Q16-AnyCPU": "[15.1.2, )",
+          "Microsoft.Bcl.TimeProvider": "[11.0.1, )",
           "Microsoft.Playwright": "[1.65.2, )",
           "mu88.Shared": "[9.0.1, )"
         }
       },
       "Magick.NET-Q16-AnyCPU": {
         "type": "CentralTransitive",
-        "requested": "[15.1.1, )",
-        "resolved": "15.1.1",
-        "contentHash": "pc03mWTCPiAssEfVoAwEVpnv1ColVNPDPcmZzF0R67KDnes43xcrJNVlXJH6nlvTLgST99SMIk1hzBPwO75yEQ==",
+        "requested": "[15.1.2, )",
+        "resolved": "15.1.2",
+        "contentHash": "WX4Kzvx9WdXdct16BOLOZ36m7NIp87EvqMueFbsafVHV86pl9EMKkxexnm5w46/E/TZen8QqyJfXppO3otWL2w==",
         "dependencies": {
-          "Magick.NET.Core": "15.1.1"
+          "Magick.NET.Core": "15.1.2"
         }
       },
       "Microsoft.Bcl.TimeProvider": {
         "type": "CentralTransitive",
-        "requested": "[11.0.0, )",
-        "resolved": "11.0.0",
-        "contentHash": "DEP/Dr6xiUv+hlFIdrbwYWdwVJ25D8IRZ7P7pLd+LgziWvfzLbPHvQn4UvB3CmaEVxpJuP/bNu4gLe5s9T4RXg=="
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "Gw8bQUeaJhATEq2Fs6J+xzXw3ADBnZnwTlNMnfmG6K9xchuZZmNhRkNAunfrJ5Pf9Rvgz3sfV1gz0yAIQlpR9g=="
       },
       "Microsoft.Playwright": {
         "type": "CentralTransitive",
@@ -201,22 +201,22 @@
     "net11.0/linux-arm64": {
       "Magick.NET-Q16-AnyCPU": {
         "type": "CentralTransitive",
-        "requested": "[15.1.1, )",
-        "resolved": "15.1.1",
-        "contentHash": "pc03mWTCPiAssEfVoAwEVpnv1ColVNPDPcmZzF0R67KDnes43xcrJNVlXJH6nlvTLgST99SMIk1hzBPwO75yEQ==",
+        "requested": "[15.1.2, )",
+        "resolved": "15.1.2",
+        "contentHash": "WX4Kzvx9WdXdct16BOLOZ36m7NIp87EvqMueFbsafVHV86pl9EMKkxexnm5w46/E/TZen8QqyJfXppO3otWL2w==",
         "dependencies": {
-          "Magick.NET.Core": "15.1.1"
+          "Magick.NET.Core": "15.1.2"
         }
       }
     },
     "net11.0/linux-x64": {
       "Magick.NET-Q16-AnyCPU": {
         "type": "CentralTransitive",
-        "requested": "[15.1.1, )",
-        "resolved": "15.1.1",
-        "contentHash": "pc03mWTCPiAssEfVoAwEVpnv1ColVNPDPcmZzF0R67KDnes43xcrJNVlXJH6nlvTLgST99SMIk1hzBPwO75yEQ==",
+        "requested": "[15.1.2, )",
+        "resolved": "15.1.2",
+        "contentHash": "WX4Kzvx9WdXdct16BOLOZ36m7NIp87EvqMueFbsafVHV86pl9EMKkxexnm5w46/E/TZen8QqyJfXppO3otWL2w==",
         "dependencies": {
-          "Magick.NET.Core": "15.1.1"
+          "Magick.NET.Core": "15.1.2"
         }
       }
     }
