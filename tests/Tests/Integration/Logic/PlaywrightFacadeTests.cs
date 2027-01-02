@@ -26,12 +26,12 @@ public class PlaywrightFacadeTests : PlaywrightTests
         // Arrange
         var testee = new PlaywrightFacade();
         var result = await testee.GetPlaywrightPageAsync();
+        var browser = result.Context.Browser ?? throw new InvalidOperationException("Expected the page to belong to a browser.");
 
-        // Act & Assert
+        // Act
         await testee.DisposeAsync();
 
         // Assert
-        var createScreenShotAsync = async () => await result.ScreenshotAsync();
-        await createScreenShotAsync.Should().ThrowAsync<Exception>().WithMessage("*disposed*");
+        browser.IsConnected.Should().BeFalse();
     }
 }
